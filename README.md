@@ -6,4 +6,5 @@ This repository houses all of the agent plugins that I make for my own personal 
 
 ## Plugins
 
-- [Clean Architecture](plugins/clean-architecture/README.md): review and guide changes against Clean Architecture boundaries.
+- [Clean Architecture](software-development/clean-architecture/README.md): evaluate, design, plan, and implement changes around Clean Architecture boundaries.
+- [Rigorous SDLC](software-development/rigorous-sdlc/README.md): plan and implement features in reviewable, validated phases.
