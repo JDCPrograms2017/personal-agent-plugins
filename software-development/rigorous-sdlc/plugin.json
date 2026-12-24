@@ -1,6 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "rigorous-sdlc",
+  "displayName": "Rigorous SDLC",
   "version": "1.0.0",
   "description": "Plan and implement features in reviewable, validated SDLC phases.",
   "keywords": ["sdlc", "feature-planning", "incremental-development", "testing", "pull-requests"]
