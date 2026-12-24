@@ -6,11 +6,11 @@
     },
     "plugins": [
         {
-            "name": "Rigorous SDLC",
+            "name": "rigorous-sdlc",
             "source": "./software-development/rigorous-sdlc"
         },
         {
-            "name": "Clean Architecture",
+            "name": "clean-architecture",
             "source": "./software-development/clean-architecture"
         }
     ]

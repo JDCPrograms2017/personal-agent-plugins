@@ -1,6 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "clean-architecture",
+  "displayName": "Clean Architecture",
   "version": "1.1.0",
   "description": "Evaluate, design, plan, and implement software changes using practical Clean Architecture principles.",
   "keywords": ["clean-architecture", "dependency-inversion", "architecture-review", "architecture-planning"]
