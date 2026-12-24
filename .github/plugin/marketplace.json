@@ -1,0 +1,17 @@
+{
+    "name": "personal-agent-plugins",
+    "owner": {
+        "name": "JDCPrograms2017",
+        "email": "jchadwick423@gmail.com"
+    },
+    "plugins": [
+        {
+            "name": "Rigorous SDLC",
+            "source": "./software-development/rigorous-sdlc"
+        },
+        {
+            "name": "Clean Architecture",
+            "source": "./software-development/clean-architecture"
+        }
+    ]
+}
